@@ -1,16 +1,19 @@
-## Hi there 👋
+## R.M. Kavindu Nalinda
 
-<!--
-**kavindunalinda/kavindunalinda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lead Web Developer at Xpersive Labs, Colombo. I build Python automation and
+data-extraction tools for e-commerce, and front-end features for an
+e-commerce SaaS platform.
 
-Here are some ideas to get you started:
+**What I work with**
+- Python: Playwright, curl_cffi, BeautifulSoup, Google Sheets API
+- Web: Next.js, React, TypeScript
+- Data and tooling: Prisma, PostgreSQL, Docker, Git, CI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I've built**
+- Alibaba Supplier Intelligence Tool: automated supplier research for an Australian importer
+- Storefront v2 UI for the Xpersive e-commerce platform
+- Scraper demos: Google Maps reviews, competitor prices, SERP rank tracking
+
+Most of my work is in private client repositories.
+
+Contact: kavindu.naali@gmail.com
